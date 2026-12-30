@@ -82,14 +82,6 @@ Portafolio-Sistemas-Distribuidos/
 
 ---
 
-## Notas de revisión
-
-* **APE 01:** falta la conclusión de Ariana Córdova y el diagrama del caso de estudio.
-* **APE 04:** el título del PDF menciona Node.js/REST, pero la implementación es en Python (IPC, sockets e IA).
-* **APE 05:** el encabezado del PDF conserva la plantilla de la práctica 1.
-* **APE 06:** API con datos estáticos de ejemplo y preguntas de control pendientes. Los guiones indican Java 17 / Spring Boot 3.2, pero el proyecto usa Java 25 / Spring Boot 3.5.16.
-* **Repositorio:** `.gitignore` excluye directorios generados (`target/`, `dist/`, `__pycache__/`, `node_modules/`).
-
 ---
 
 ## Evaluación
